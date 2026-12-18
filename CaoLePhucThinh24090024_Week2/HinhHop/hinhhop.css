@@ -1,0 +1,29 @@
+.hinhhop {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.hinh1 {
+  width: 250px; 
+  height: 250px; 
+  background: blue;
+}
+
+.hinh2 { 
+  width: 250px; 
+  height: 250px; 
+  background: yellow; 
+}
+
+.hinh3 { 
+  width: 250px; 
+  height: 250px; 
+  background: red;
+}
+
+.hinh4 { 
+  width: 250px; 
+  height: 250px; 
+  background: purple;
+}
