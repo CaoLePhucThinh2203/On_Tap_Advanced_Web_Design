@@ -1,6 +1,6 @@
-# Week 02
+# BUOI 2
 
-Các bài tập của Tuần 2
+Các bài tập của Buổi 2
 
 ## Danh sách bài tập
 

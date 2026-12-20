@@ -1,6 +1,6 @@
-# Week 01
+# Buoi 1
 
-Các bài tập của Tuần 1
+Các bài tập của buổi 1
 
 ## Danh sách bài tập
 
