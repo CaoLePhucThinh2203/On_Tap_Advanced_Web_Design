@@ -7,14 +7,14 @@ function myFunction1() {
     var value = c.options[c.selectedIndex].value;
     value = parseInt(value);
     var k;
-    switch (value){
-        case 1:{
+    switch (value) {
+        case 1: {
             k = (a+(b*2))/3;
             k= parseFloat(k);
             document.getElementById('result').value = k;
             break;
         }
-        case 2:{
+        case 2: {
             k = ((a*2)+(b*3))/5;
             k= parseFloat(k);
             document.getElementById('result').value = k;
@@ -24,6 +24,10 @@ function myFunction1() {
             k = ((a*3)+(b*4))/7;
             k= parseFloat(k);
             document.getElementById('result').value = k;
+            break;
+        }
+        default: {
+            alert("Nam hoc khong hop le");
             break;
         }
     }
@@ -43,4 +47,6 @@ function myFunction1() {
 function myFunction2(){
     document.getElementById('text_1').value = "";
     document.getElementById('text_2').value = "";
+    document.getElementById('result').value = "";
+    document.getElementById('display').innerHTML = "";
 }
