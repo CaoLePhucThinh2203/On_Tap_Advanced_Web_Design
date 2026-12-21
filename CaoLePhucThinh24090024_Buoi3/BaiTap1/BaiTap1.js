@@ -1,4 +1,3 @@
-
 function myFunction1() {
     var a = document.getElementById('text_1').value;
     a = parseInt(a);
@@ -13,16 +12,19 @@ function myFunction1() {
             k = (a+(b*2))/3;
             k= parseFloat(k);
             document.getElementById('result').value = k;
+            break;
         }
         case 2:{
             k = ((a*2)+(b*3))/5;
             k= parseFloat(k);
             document.getElementById('result').value = k;
+            break;
         }
         case 3: {
             k = ((a*3)+(b*4))/7;
             k= parseFloat(k);
             document.getElementById('result').value = k;
+            break;
         }
     }
     if(k>=9){

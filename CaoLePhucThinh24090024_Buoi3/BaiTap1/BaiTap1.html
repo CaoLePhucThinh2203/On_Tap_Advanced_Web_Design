@@ -1,75 +1,47 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title></title>
-    <script src="BaiTap1.js"></script>
+  <meta charset="UTF-8">
+  <title>Bảng điểm của em</title>
+  <script src="BaiTap1.js"></script>
 </head>
 <body>
-    <div class="container">
-        <h1>BANG DIEM CUA EM</h1>
-        <div id="input">
-            <span>Semester1:</span>
-            <input type="text" name="inputa" id="text_1" size="40px">
-        </div>
-        <div id="input">
-            <span>Semester2:</span>
-            <input type="text" name="inputa" id="text_2" size="40px">
-        </div>
-        <div id="input">
-            <div id="form-horizontal">
-                <div class="row">
-                    <div class="col-sm-2">
-                        <span>Year:</span>
-                    </div>
-                    <div class="col-sm-2">
-                        <select style="width: 50px; color: red" id="select">
-                            <option value="1">1</option>
-                            <option value="2">2</option>
-                            <option value="3">3</option>
-                        </select>
-                    </div>
-                    <div class="col-sm-8">
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div id="input">
-            <div id="form-horizontal">
-                <div class="row">
-                    <div class="col-sm-2">
-                        <span>Summarise:</span>
-                    </div>
-                    <div class="col-sm-10">
-                        <input type="text" name="result" id="result" size= "40" disabled="true">
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div id="input">
-            <div id = "form-horizontal">
-                <div class="row">
-                    <div class="col-sm-10">
-                        <p id="display">
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div id="form-horizontal">
-            <div class="row">
-                <div class="col-sm-4">
 
-                </div>
-                <div class="col-sm-2">
-                    <input type="button" name="ok" id="ok" value="OK" onclick="myFunction1()">
-                </div>
-                <div class="col-sm-2">
-                    <input type="button" name="cancel" id="cancel" value="Cancel" onclick="myFunction2()">
-                </div>
-            </div>
-        </div>
+  <div class="container">
+    <h1>BANG DIEM CUA EM</h1>
+
+    
+    <div class="form-row">
+      <span>Semester1:</span>
+      <input type="text" id="text_1">
     </div>
+
+    <div class="form-row">
+      <span>Semester2:</span>
+      <input type="text" id="text_2">
+    </div>
+
+    <div class="form-row">
+      <span>Year:</span>
+      <select id="select">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+      </select>
+    </div>
+
+    <div class="form-row">
+      <span>Summarise:</span>
+      <input type="text" id="result" disabled>
+    </div>
+
+    <p id="display"></p>
+
+    <div class="buttons">
+      <button class="btn" onclick="myFunction1()">OK</button>
+      <button class="btn" onclick="myFunction2()">Cancel</button>
+    </div>
+  </div>
 
 </body>
 </html>
