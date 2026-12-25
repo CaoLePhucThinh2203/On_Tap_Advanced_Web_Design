@@ -1,0 +1,11 @@
+.title {
+    text-align: center;
+    color: #a52a2a;
+    font-family: "Comic Sans MS";
+    margin: 30px 0;
+}
+
+.card-img-top {
+    height: 350px;
+    object-fit: cover;
+}
