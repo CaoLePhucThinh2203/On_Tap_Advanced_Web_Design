@@ -11,7 +11,7 @@ var women = [
     { id: 3, name: "Set áo chân váy đen", code: "US0002", price: "300.000", image: "images/nu3.png" },
     { id: 4, name: "Đầm trắng", code: "US0003", price: "300.000", image: "images/nu4.png" }
 ];
-
+    
 function listProducts() {
     for (let i = 0; i < man.length; i++) {
         var demo = '<div class="col-3"><div class="card">';
